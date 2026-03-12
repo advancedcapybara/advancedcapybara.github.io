@@ -1,0 +1,13 @@
+body{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width:100vw;
+	height: 100vh;
+	overflow: hidden;
+	font-smooth: always;
+}
+
+#game{
+	border:3px black solid;
+}
