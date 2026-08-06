@@ -1,12 +1,28 @@
 <!DOCTYPE html>
-<html>
-<head>
-	<link rel="stylesheet" href="style.css">
-	<title>The Platform</title>
-</head>
-<body>
-	<canvas id="game" width=1024 height=768></canvas>
-</body>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<link rel="icon" type="image/svg+xml" href="/vite.svg" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="color-scheme" content="light dark" />
+		<title>Replier</title>
+		<script type="module" crossorigin src="/assets/index-ChB3IVhM.js"></script>
+		<link rel="stylesheet" crossorigin href="/assets/index-BZIE1C7B.css">
+	</head>
+	<body>
+		<div id="app"></div>
+	</body>
+	<script>
+		document.addEventListener("keydown", (event) => {
+			if (event.altKey) {
+				document.body.classList.add('alt')
+			}
+		});
+
+		document.addEventListener("keyup", (event) => {
+			if (!event.altKey) {
+				document.body.classList.remove('alt')
+			}
+		});
+	</script>
 </html>
-<script src="icons.js"></script>
-<script src="main.js"></script>
